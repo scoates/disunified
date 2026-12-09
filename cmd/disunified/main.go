@@ -47,6 +47,7 @@ import (
 	_ "github.com/TechBlueprints/disunified/internal/drivers/breakout"
 	_ "github.com/TechBlueprints/disunified/internal/drivers/podman"
 	_ "github.com/TechBlueprints/disunified/internal/drivers/proxmox"
+	_ "github.com/TechBlueprints/disunified/internal/drivers/snmp-bridge"
 	_ "github.com/TechBlueprints/disunified/internal/drivers/sonic"
 	_ "github.com/TechBlueprints/disunified/internal/drivers/stub"
 )
